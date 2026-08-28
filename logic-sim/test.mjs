@@ -64,12 +64,12 @@ t('需求 = 10×n^1.5', () => {
 });
 
 console.log('== 波次缩放 ==');
-t('刷怪间隔封顶(1.0→0.7)', () => {
-  assert.ok(spawnInterval(0) >= 0.999 && spawnInterval(300) >= 0.699 && spawnInterval(999) === 0.7);
+t('刷怪间隔封顶(1.0→0.8)', () => {
+  assert.ok(spawnInterval(0) >= 0.999 && spawnInterval(300) >= 0.799 && spawnInterval(999) === 0.8);
 });
-t('波次 1→4 封顶', () => {
+t('波次 1→3 封顶', () => {
   assert.equal(waveSize(0), 1);
-  assert.equal(waveSize(300), 4);
+  assert.equal(waveSize(300), 3);
 });
 
 console.log('== 哈基米德公式 ==');

@@ -6,7 +6,7 @@ const N = Number(process.argv[2] || 500);
 const DT = 0.05;
 const DURATION = 300;
 const PLAYER_RAW_DPS = Number(process.env.DPS || 40); // 远程等效 DPS（可用 DPS=xx 覆盖）
-const MELEE_DPS = Number(process.env.MELEE || 24);  // 数据线近战清怪 DPS
+const MELEE_DPS = Number(process.env.MELEE || 40);  // 数据线横扫（AoE 清怪，等效 DPS）
 const DODGE = Number(process.env.DODGE || 0.6);      // 走位减伤率：模拟假设玩家躲开 60% 接触伤害
 const BOSS_AT = 120;
 const BOSS_HP = 1000;

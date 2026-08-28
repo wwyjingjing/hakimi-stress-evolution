@@ -2,8 +2,8 @@
 export const RULES = {
   stress: { max: 100, kill: 2, hurt: 15, surround: 1, decay: 3, modeDecay: 6, penalty: 0.3, bonus: 0.3 },
   exp: { base: 10, pow: 1.5 },
-  wave: { base: 1, perSec: 55, cap: 4 },
-  interval: { start: 1.0, end: 0.7, total: 300 },
+  wave: { base: 1, perSec: 60, cap: 3 },
+  interval: { start: 1.0, end: 0.8, total: 300 },
   enemyStressPerDmg: 0.2,
   enrage: { speedMult: 1.2, takeDmgMult: 1.3 },
   upgrades: { dmg: 0.15, hp: 15, speed: 0.10 },

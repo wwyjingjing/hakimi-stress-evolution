@@ -1,0 +1,12 @@
+{
+  "max": 100,
+  "kill": 2,
+  "hurt": 15,
+  "surround": 1,
+  "decay": 3,
+  "modeDecay": 6,
+  "penalty": 0.3,
+  "bonus": 0.3,
+  "modeAttackSpeed": 0.2,
+  "modeMoveSpeed": 0.1
+}

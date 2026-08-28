@@ -1,0 +1,13 @@
+{
+  "evolutions": [
+    {
+      "id": "laocai",
+      "name": "牢财线",
+      "skills": [
+        { "name": "提抖放哈", "base": 8, "stress": 10, "desc": "位移 2 格接哈气（应激版位移 2.5 格）" },
+        { "name": "扒拉御膳", "base": 15, "stress": 20, "desc": "全方位爪击 3 段（应激版范围 +30%）" },
+        { "name": "愁容满面", "base": 0, "stress": 0, "desc": "恐惧光环（应激版范围更大）" }
+      ]
+    }
+  ]
+}

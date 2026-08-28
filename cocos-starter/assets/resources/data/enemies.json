@@ -1,0 +1,7 @@
+{
+  "enemies": [
+    { "id": "naimao", "name": "奶猫", "hp": 20, "speed": 60, "dmg": 5, "radius": 22 },
+    { "id": "jiemao", "name": "街猫", "hp": 25, "speed": 70, "dmg": 6, "radius": 24 },
+    { "id": "xiaohou", "name": "猴山小猴", "hp": 22, "speed": 85, "dmg": 6, "radius": 22 }
+  ]
+}
